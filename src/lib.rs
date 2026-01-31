@@ -193,7 +193,7 @@ where
     onewire.write_byte(commands::READ_SCRATCHPAD, delay)?;
     let mut scratchpad = [0; 9];
     onewire.read_bytes(&mut scratchpad, delay)?;
-    check_crc8(&scratchpad)?;
+    check_crc8(&scratchpad, false)?;
     Ok(scratchpad)
 }
 
