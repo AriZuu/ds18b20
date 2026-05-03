@@ -19,5 +19,5 @@ A Rust DS18B20 temperature sensor driver for [embedded-hal](https://github.com/r
 """
 
 [dependencies]
-one-wire-bus = { git = "https://github.com/AriZuu/one-wire-bus.git", branch = "dev" }
+one-wire-bus = { git = "https://github.com/AriZuu/one-wire-bus.git", branch = "strong_dev" }
 embedded-hal = { version = "1.0" }
